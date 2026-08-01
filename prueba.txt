@@ -1,0 +1,23 @@
+# para probar offline
+
+python3 tests/generate_sample_pcap.py
+./build/http_monitor /L:tests/fixtures/sample.pcap 120
+
+
+
+
+# para lanzar on-line por un tiempo t en segundos
+
+sudo /home/home/entrevista-lumu-cpp/build/http_monitor 30
+
+
+# para lanzar servidores de prueba 
+
+./runhttp.sh
+
+# para lanzar pruebas unitarias e2e
+
+./build/core_tests
+
+
+

@@ -1,0 +1,6 @@
+[requires]
+pcapplusplus/23.09
+
+[generators]
+CMakeDeps
+CMakeToolchain
